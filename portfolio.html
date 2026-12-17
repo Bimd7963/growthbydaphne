@@ -2,15 +2,15 @@
 <html lang="fr" class="no-js"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daphné Martin Marin | Portfolio growth marketing</title>
-<meta name="description" content="Portfolio de Daphné Martin Marin, growth marketer : trois cas chiffrés, de la pub Meta à la signature, avec les captures à l'appui.">
+<title>Daphné Martin Marin | Portfolio conseil data marketing et expérience client</title>
+<meta name="description" content="Portfolio de Daphné Martin Marin, consultante data marketing et expérience client : parcours en cabinet de conseil et trois cas chiffrés, du cadrage à la mesure, avec les captures à l'appui.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://growthbydaphne.com/portfolio.html">
 <meta property="og:url" content="https://growthbydaphne.com/portfolio.html">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Daphné Martin Marin, growth marketer">
-<meta property="og:description" content="Je lance des offres et je construis toute la chaîne d'acquisition, de la pub jusqu'à la signature.">
+<meta property="og:title" content="Daphné Martin Marin, consultante data marketing et expérience client">
+<meta property="og:description" content="Je cadre le sujet, je mets les mains dans les outils (CRM, tracking, automatisations) et je mesure ce que ça rapporte.">
 <meta property="og:image" content="https://growthbydaphne.com/assets/img/og-growthbydaphne.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -148,9 +148,10 @@ p { margin: 0 0 12px; }
 .leak strong { color: var(--rust); font-weight: 500; }
 .hand-note { font-family: var(--hand); font-size: 21px; line-height: 1.3; margin: 14px 0 0; transform: rotate(-1.5deg); opacity: 0.9; }
 .hand-note a { border-bottom: 1px solid var(--gold); }
-.funnel--win .row:last-child .bar i { background: var(--gold-dark); }
-.leak--win { border-left-color: var(--gold-dark); }
-.leak--win strong { color: var(--plum); }
+.facts { margin: 22px 0 6px; display: grid; gap: 18px; }
+.facts > div { display: grid; grid-template-columns: 4.6em minmax(0, 1fr); gap: 14px; align-items: baseline; }
+.facts dt { font-family: var(--serif); font-size: 20px; line-height: 1.2; color: var(--gold-dark); white-space: nowrap; }
+.facts dd { margin: 0; font-size: 14.5px; line-height: 1.5; opacity: 0.8; }
 .funnel-card--inline { max-width: 640px; margin: 40px 0 0; transform: rotate(-0.6deg); box-shadow: 0 6px 20px rgba(61, 29, 51, 0.16); }
 
 /* --- sommaire --- */
@@ -174,10 +175,13 @@ p { margin: 0 0 12px; }
 .intro { font-size: 16.5px; line-height: 1.7; max-width: 70ch; margin: 0 0 6px 88px; opacity: 0.88; }
 
 /* --- principes --- */
-.principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 48px; margin-left: 88px; }
-.principle { padding: 22px 0; border-top: 1px dashed rgba(61, 29, 51, 0.26); }
+.principles { margin-left: 88px; max-width: 860px; }
+.principle { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 24px; padding: 18px 0; border-top: 1px dashed rgba(61, 29, 51, 0.26); }
+.principle > * { grid-column: 2; }
+.principle > .kicker { grid-column: 1; grid-row: 1 / span 2; color: var(--gold-dark); padding-top: 7px; margin: 0; }
 .principle h3 { font-family: var(--serif); font-weight: 400; font-size: 21px; line-height: 1.3; margin: 0 0 8px; }
 .principle p { font-size: 15px; line-height: 1.65; opacity: 0.82; margin: 0; }
+.principle p b { font-weight: 500; color: var(--gold-dark); }
 
 /* --- chiffres clés --- */
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin: 30px 0 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -328,7 +332,10 @@ p { margin: 0 0 12px; }
   .row .v { font-size: 17px; }
   .sec-head { grid-template-columns: 1fr; }
   .sec-num { grid-row: auto; margin-bottom: 10px; font-size: 32px; }
-  .principles, .builds, .skills { grid-template-columns: 1fr; }
+  .builds, .skills { grid-template-columns: 1fr; }
+  .principle { grid-template-columns: 1fr; }
+  .principle > .kicker { grid-column: 1; grid-row: auto; padding-top: 0; margin-bottom: 6px; }
+  .principle > * { grid-column: 1; }
   .kpis, #immoKpis { grid-template-columns: 1fr 1fr; }
   #immoKpis .kpi:nth-child(n+3) { border-top: 1px solid rgba(255, 243, 230, 0.24); }
   .kpi, .kpi + .kpi { padding: 16px 12px 16px 0; border-left: 0; border-top: 1px solid var(--line); }
@@ -361,7 +368,7 @@ p { margin: 0 0 12px; }
 
 <body>
 
-<div class="dispo"><strong>Disponible dès janvier 2027</strong> pour un CDI à Paris, en growth, paid acquisition ou conseil en marketing digital. <a href="#contact">Me contacter</a></div>
+<div class="dispo"><strong>Disponible dès janvier 2027</strong> pour un CDI en cabinet de conseil à Paris : data marketing, CRM et expérience client. <a href="#contact">Me contacter</a></div>
 
 <header class="nav">
   <div class="nav-inner">
@@ -378,35 +385,37 @@ p { margin: 0 0 12px; }
   <div class="hero-body">
     <div>
       <h1>Daphné Martin Marin</h1>
-      <p class="role">growth marketer.</p>
+      <p class="role">consultante data &amp; CX.</p>
       <div class="filet"></div>
-      <p class="lede">Je lance des offres et je construis toute la chaîne d'acquisition, de la pub jusqu'à la signature. Chaque lancement est pour moi une série d'hypothèses chiffrées : ce que j'attends, ce que je mesure, ce que je change.</p>
+      <p class="lede">Deux ans et demi de conseil chez Wavestone en expérience client et transformation, puis un an à construire moi-même toute la chaîne d'acquisition d'une agence : CRM, tracking, automatisations. Je cadre le sujet, je mets les mains dans les outils et je mesure ce que ça rapporte.</p>
       <div class="contact">
         <a href="mailto:daph.mmg@gmail.com">daph.mmg@gmail.com</a>
         <a href="https://www.linkedin.com/in/daphne-martin1" target="_blank" rel="noopener">LinkedIn ↗</a>
         <span>Paris</span>
       </div>
     </div>
-    <div class="funnel-card" aria-label="Funnel de l'agence immobilière">
+    <div class="funnel-card" aria-label="Parcours en bref">
       <div class="ribbon"></div>
-      <p class="figtitle">542 € de pub Meta, <em>91 k€ de commissions potentielles</em></p>
-      <p class="small">Agence immobilière cofondée à Chambéry, oct. 2025 à sept. 2026, tous canaux confondus</p>
-      <div class="funnel funnel--win" id="immoFunnel"></div>
-      <div class="leak leak--win"><strong>La pub a amorcé le reste.</strong> 2 mandats signés en direct, puis la fiche Google et la recommandation ont apporté les 2 suivants.</div>
-      <p class="hand-note"><a href="#immo">le détail dans le cas 1 →</a></p>
+      <p class="figtitle">Du conseil au terrain, <em>en quelques chiffres</em></p>
+      <dl class="facts">
+        <div><dt>2,5 ans</dt><dd>de conseil chez Wavestone, en expérience client et transformation</dd></div>
+        <div><dt>6</dt><dd>personnes managées, dont 3 recrutées</dd></div>
+        <div><dt>0 dév</dt><dd>pour l'agence que j'ai cofondée : CRM, tracking, automatisations et site construits moi-même</dd></div>
+      </dl>
+      <p class="hand-note"><a href="#avant">le parcours en détail →</a></p>
     </div>
   </div>
 </section>
 
 <nav class="toc" aria-label="Sections">
   <div class="toc-inner">
-    <a href="#methode">Ma réflexion</a>
-    <a href="#immo">Cas 1 · l'agence immo</a>
-    <a href="#kit">Cas 2 · le kit</a>
-    <a href="#auto">Cas 3 · l'automatisation</a>
+    <a href="#methode">Ma méthode</a>
+    <a href="#avant">Parcours conseil</a>
+    <a href="#immo">Cas 1 · acquisition et CRM</a>
+    <a href="#kit">Cas 2 · go-to-market</a>
+    <a href="#auto">Cas 3 · intégration martech</a>
     <a href="#competences">Compétences</a>
     <a href="#construire">Labo</a>
-    <a href="#avant">Conseil</a>
   </div>
 </nav>
 
@@ -416,13 +425,50 @@ p { margin: 0 0 12px; }
     <div class="sec-head">
       <span class="sec-num">01</span>
       <div class="kicker">Méthode</div>
-      <h2>Comment je réfléchis</h2>
+      <h2>Comment je mène une mission</h2>
     </div>
+    <p class="intro" style="margin-bottom:18px">Chaque étape d'une mission, ce que j'y fais, et un exemple tiré de mes projets.</p>
     <div class="principles">
-      <div class="principle"><h3>Sans référence, j'achète de la donnée</h3><p>Sur un marché sans concurrent ni étude, je paie un premier volume de leads pour voir où le tunnel fuit, avant de chercher à vendre.</p></div>
-      <div class="principle"><h3>Je compte en clients, pas en leads</h3><p>Un CPL ne dit rien seul. Je le ramène au coût par mandat signé et à ce que le mandat rapporte.</p></div>
-      <div class="principle"><h3>Je lis les canaux ensemble</h3><p>La pub a nourri la fiche Google et le bouche-à-oreille. Juger chaque canal séparément aurait fait couper celui qui portait les autres.</p></div>
-      <div class="principle"><h3>Un signal faible n'est pas une conclusion</h3><p>Une seule réponse sur un email de relance, c'est une piste à tester, pas un diagnostic. Je l'écris comme tel.</p></div>
+      <div class="principle"><div class="kicker">1 · Cadrer</div><h3>Je pars de l'existant avant de proposer</h3><p><b>Ex. Wavestone :</b> état des lieux, personae et benchmark sectoriel pour un opérateur de transport régional, avant de proposer un positionnement.</p></div>
+      <div class="principle"><div class="kicker">2 · Diagnostiquer</div><h3>Je croise les chiffres et le terrain</h3><p><b>Ex. Arval :</b> funnel d'adoption d'une app de mobilité (acquisition, activation, rétention), puis une vingtaine d'entretiens clients pour comprendre les chiffres.</p></div>
+      <div class="principle"><div class="kicker">3 · Analyser</div><h3>Je lis les canaux ensemble</h3><p><b>Ex. l'agence immo :</b> la pub a amorcé les avis, puis la fiche Google, qui a apporté 2 mandats de plus. Couper la pub sur son seul ROI direct aurait été une erreur.</p></div>
+      <div class="principle"><div class="kicker">4 · Recommander</div><h3>Je chiffre, puis je fais prioriser</h3><p><b>Ex. Wavestone :</b> analyse des flux et coûts logistiques d'un terminal sous Excel, recommandations chiffrées, puis atelier de priorisation urgent / facile avec le client.</p></div>
+      <div class="principle"><div class="kicker">5 · Mettre en œuvre</div><h3>Je mets les mains dans les outils</h3><p><b>Ex. le kit :</b> scénarios Make et appels d'API pour relier le paiement, les emails et la facturation.</p></div>
+      <div class="principle"><div class="kicker">6 · Faire adopter</div><h3>Une stratégie vaut ce que les équipes en font</h3><p><b>Ex. Wavestone :</b> kits managers, FAQ et éléments de langage pour accompagner 5 directions dans la conduite du changement.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARCOURS CONSEIL ============ -->
+<section class="section section--cream reveal" id="avant">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <div class="kicker">Parcours conseil</div>
+      <h2>Du diagnostic à l'adoption, en cabinet et dans des grands groupes</h2>
+    </div>
+    <div class="firm">
+      <div class="ribbon"></div>
+      <div class="firm-head">
+        <h3>Wavestone, cabinet de conseil</h3>
+        <div class="meta">Consultante expérience client et transformation · déc. 2021 à juin 2024</div>
+      </div>
+      <div class="case">
+        <div class="steps">
+          <div class="step"><h3>Stratégie expérience client</h3><p>Pour un opérateur de transport régional : état des lieux, personae, benchmark sectoriel, concept de positionnement et de communication, plan d'amélioration continue. Participation à la réponse à l'appel d'offres.</p></div>
+          <div class="step"><h3>Analyse et recommandations chiffrées</h3><p>Analyse des flux et coûts logistiques d'un terminal sous Excel (TCD), recommandations chiffrées et atelier de priorisation urgent / facile avec le client.</p></div>
+          <div class="step"><h3>Pilotage et conduite du changement</h3><p>Programme sur 5 directions (SI, relation client, BU…) : kits managers, FAQ, éléments de langage, animation des comités de pilotage et de projet. Fin de mission menée seule en l'absence du manager, avec un client qui m'adressait directement ses demandes.</p></div>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>Ateliers et séminaires</h3><p>Conception et animation d'ateliers d'intelligence collective, d'un séminaire feuille de route et d'un atelier pour l'AFRC sur l'IA et la relation client. Intervention dans un séminaire sur les tendances de l'expérience client.</p></div>
+          <div class="step"><h3>Management et vie du cabinet</h3><p>Coordination du pôle Intelligence Collective : équipe de 6 personnes dont 3 recrutées, onboarding, suivi de charge, reporting à la direction. Création d'une formation suivie par une quinzaine de nouveaux arrivants.</p></div>
+          <div class="step"><h3>Multi-missions</h3><p>Jusqu'à 2 missions menées en même temps.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="before">
+      <div><h3>Arval, BNP Paribas</h3><div class="meta">Cheffe de produit nouvelles mobilités · 2020</div><p>Funnel d'adoption d'une app de mobilité (acquisition, activation, rétention), puis entretiens pour comprendre les chiffres. Design Sprint de 5 jours après une vingtaine d'entretiens clients : prototype testé avec 5 clients, MVP priorisé.</p></div>
+      <div><h3>EDF Pulse Studio</h3><div class="meta">Cheffe de projet innovation · 2020 à 2021</div><p>KPI d'expérimentation des POC, guides d'entretien et enquêtes utilisateurs, ateliers d'idéation. Veille et partage de connaissances avec les équipes de Berlin, Madrid, Moscou et des États-Unis.</p></div>
     </div>
   </div>
 </section>
@@ -431,11 +477,11 @@ p { margin: 0 0 12px; }
 <section class="section section--plum reveal" id="immo">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">02</span>
-      <div class="kicker">Cas 1 · l'agence immo</div>
-      <h2>La pub comme point de départ d'un <em class="gold">effet boule de neige</em></h2>
+      <span class="sec-num">03</span>
+      <div class="kicker">Cas 1 · stratégie d'acquisition et CRM</div>
+      <h2>Lire les canaux ensemble : la pub, point de départ d'un <em class="gold">effet boule de neige</em></h2>
     </div>
-    <p class="intro">Agence immobilière cofondée à Chambéry, oct. 2025 à sept. 2026. J'ai piloté toute l'acquisition et construit les outils, sur un marché local très concurrentiel, avec un budget pub de quelques euros par jour.</p>
+    <p class="intro">Agence immobilière cofondée à Chambéry, oct. 2025 à sept. 2026. J'ai défini la stratégie d'acquisition, construit le CRM et le plan de tracking, puis piloté la performance, sur un marché local très concurrentiel, avec un budget pub de quelques euros par jour.</p>
     <div class="kpis" id="immoKpis"></div>
     <div class="case">
       <div>
@@ -446,9 +492,10 @@ p { margin: 0 0 12px; }
       <div class="steps">
         <div class="step"><h3>La pub Meta</h3><p>Formulaires instantanés ciblés sur les propriétaires vendeurs du bassin chambérien. 53 leads qualifiés pour 542 €, soit 10,2 € par lead en moyenne. La variante gagnante, une carte des prix au m² par quartier, est descendue à 6,97 € : on donne une information utile avant de demander quoi que ce soit.</p></div>
         <div class="step"><h3>Du lead au mandat</h3><p>Chaque lead rappelé dans l'heure grâce à l'automatisation. Sur les vendeurs qualifiés rencontrés, 57 % ont signé un mandat. Les 2 mandats venus directement de la pub représentent 71 k€ de commissions potentielles, pour 542 € de dépense.</p></div>
-        <div class="step"><h3>Le système derrière</h3><p>CRM construit de zéro (Google Sheets et Apps Script), relié à Meta par Make. Site codé avec Claude Code, pensé pour la conversion et optimisé E-E-A-T et moteurs IA. Tracking GTM, Analytics, Clarity et pixel Meta, avec gestion du consentement.</p></div>
+        <div class="step"><h3>Le socle data et CRM</h3><p>CRM construit de zéro (Google Sheets et Apps Script), relié à Meta par Make. Site codé avec Claude Code, pensé pour la conversion et optimisé E-E-A-T et moteurs IA. Tracking GTM, Analytics, Clarity et pixel Meta, avec gestion du consentement.</p></div>
         <div class="step"><h3>La preuve que le SEO tient seul</h3><p>La fiche Google est passée d'environ la 100e à la 1re place du local pack, avec +116 % de clics et +265 % d'impressions en 3 mois. Plusieurs appelants nous ont parlé du site. Après l'arrêt de l'activité, une personne nous a encore retrouvés via les réseaux, sans aucun euro de pub.</p></div>
         <div class="step hyp"><h3>Ce que j'en retiens</h3><p>Le ROI direct de la pub (environ 270 € par mandat signé) sous-estime sa valeur. Elle a amorcé le réseau qui a fait monter la fiche Google, puis le bouche-à-oreille.</p></div>
+        <div class="step next"><h3>Transposé en mission</h3><p>Cadrer un CRM et son plan de tracking, relier chaque canal à la valeur client plutôt qu'au coût par lead, et éviter qu'une lecture canal par canal ne fasse couper le levier qui porte les autres.</p></div>
       </div>
     </div>
     <div class="shots" data-shots="immo"></div>
@@ -459,11 +506,11 @@ p { margin: 0 0 12px; }
 <section class="section section--cream reveal" id="kit">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">03</span>
-      <div class="kicker">Cas 2 · le kit</div>
-      <h2>Un tunnel de lancement qui a fait son travail de diagnostic</h2>
+      <span class="sec-num">04</span>
+      <div class="kicker">Cas 2 · go-to-market et nurturing</div>
+      <h2>Un lancement test qui a fait son travail de diagnostic</h2>
     </div>
-    <p class="intro">J'ai transformé mon système d'acquisition (CRM, scénarios Make, tutoriels et créas Meta Ads) en kit prêt à l'emploi pour mandataires immobiliers. Seule, avec un budget de test de 184 €.</p>
+    <p class="intro">J'ai transformé mon système d'acquisition (CRM, scénarios Make, tutoriels et créas Meta Ads) en kit prêt à l'emploi pour mandataires immobiliers, et testé son go-to-market seule, avec un budget de 184 €. Hypothèses posées, mesurées, corrigées.</p>
     <div class="kpis" id="kitKpis"></div>
     <div class="funnel-card funnel-card--inline" aria-label="Funnel du kit d'acquisition">
       <div class="ribbon"></div>
@@ -485,6 +532,7 @@ p { margin: 0 0 12px; }
         <div class="step"><h3>Ce que je ne sais pas encore <span class="tag tag--rust">signal faible</span></h3><p>Un email de rattrapage, 6 jours après la séquence, proposait -20 % ou un court appel contre un retour. Bonne ouverture, une seule réponse. Trop peu pour conclure : -20 % ne suffit peut-être pas à ceux qui ont vu le prix, et la valeur n'est peut-être pas perçue par les autres.</p></div>
         <div class="step next"><h3>Prochains tests <span class="tag">en cours</span></h3><p>1. Prix réduit pour le Black Friday afin d'obtenir les premiers retours clients : une première vente, encore trop tôt pour conclure. 2. Deux tests séparés sur la valeur : dans les emails, puis sur la page de vente. 3. Remonter le prix une fois la preuve sociale en place, avec plus de contenu organique pour les mandataires.</p></div>
         <div class="step"><h3>Ce que j'en retiens</h3><p>Pour une marque sans notoriété, un premier produit à prix intermédiaire demande une confiance qu'on n'a pas encore. J'aurais commencé par une offre d'entrée à petit prix.</p></div>
+        <div class="step next"><h3>Transposé en mission</h3><p>Lancer une offre ou un parcours relationnel avec des hypothèses chiffrées, instrumenter chaque étape (Meta, Brevo, Clarity) pour localiser la fuite, et formuler une recommandation qui distingue ce qui est prouvé de ce qui reste à tester.</p></div>
       </div>
     </div>
     <div class="shots" data-shots="kit"></div>
@@ -495,8 +543,8 @@ p { margin: 0 0 12px; }
 <section class="section section--milk reveal" id="auto">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">04</span>
-      <div class="kicker">Cas 3 · l'automatisation</div>
+      <span class="sec-num">05</span>
+      <div class="kicker">Cas 3 · intégration martech</div>
       <h2>Relier les outils quand aucun ne fait tout</h2>
     </div>
     <p class="intro">Pour le kit, Payhip encaisse et livre, Brevo envoie les emails, mais rien ne les relie. J'ai construit les ponts avec Make et des appels d'API, dans une logique de test : rapide, propre et presque gratuit.</p>
@@ -512,6 +560,7 @@ p { margin: 0 0 12px; }
         <div class="step"><h3>Les limites contournées</h3><p>Brevo ne sort pas un contact de la séquence quand il achète : il aurait continué à recevoir des emails de vente pour un produit déjà payé. Payhip ne peut pas héberger mon simulateur bonus. Et ses factures, pensées pour le monde anglo-saxon, n'avaient pas les mentions obligatoires françaises.</p></div>
         <div class="step"><h3>La sécurité</h3><p>Chaque notification d'achat est vérifiée par une clé de hachage avant toute action. Je m'assure qu'elle vient bien de Payhip, pour qu'un tiers ne puisse ni inonder le système ni s'ouvrir un accès.</p></div>
         <div class="step hyp"><h3>Mon arbitrage</h3><p>Tant que l'offre n'est pas validée, j'assemble des outils gratuits ou presque plutôt que de payer une plateforme tout-en-un. Étape suivante : tout regrouper sur mon site, pour un parcours client plus fluide.</p></div>
+        <div class="step next"><h3>Transposé en mission</h3><p>Choisir entre plateforme tout-en-un et assemblage d'outils selon la maturité du projet, spécifier les flux de données entre CRM, emailing et paiement, et sécuriser ce qui circule entre eux.</p></div>
       </div>
     </div>
     <div class="shots" data-shots="auto"></div>
@@ -522,17 +571,17 @@ p { margin: 0 0 12px; }
 <section class="section section--cream reveal" id="competences">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">05</span>
+      <span class="sec-num">06</span>
       <div class="kicker">Compétences</div>
-      <h2>Mes compétences, étape par étape du funnel</h2>
+      <h2>Mes compétences, du cadrage à la mesure</h2>
     </div>
     <div class="skills">
-      <div class="skill"><h3>Attirer</h3><ul><li>Meta Ads, formulaires instantanés qualifiés</li><li>SEO local et technique, fiche Google</li><li>GEO (moteurs IA), E-E-A-T</li><li>Copywriting</li></ul><a href="#immo">voir le cas 1 →</a></div>
-      <div class="skill"><h3>Convertir</h3><ul><li>Pages de vente</li><li>Séquences email Brevo, A/B tests</li><li>Lead magnet</li><li>Rendez-vous et closing</li></ul><a href="#kit">voir le cas 2 →</a></div>
-      <div class="skill"><h3>Automatiser</h3><ul><li>Make, API et webhooks</li><li>Google Apps Script (CRM sur-mesure)</li><li>Gestion des accès et facturation</li></ul><a href="#auto">voir le cas 3 →</a></div>
-      <div class="skill"><h3>Mesurer</h3><ul><li>Google Tag Manager, Analytics</li><li>Clarity (cartes de scroll, sessions)</li><li>Pixel Meta avec consentement RGPD</li><li>KPI de funnel, Excel</li></ul><a href="#kit">voir le cas 2 →</a></div>
+      <div class="skill"><h3>Cadrer</h3><ul><li>État des lieux et diagnostic</li><li>Benchmark sectoriel</li><li>Personae et parcours client</li><li>Ateliers de priorisation</li><li>Design Sprint, entretiens clients</li></ul><a href="#avant">voir le parcours →</a></div>
+      <div class="skill"><h3>Piloter</h3><ul><li>Comités de pilotage et de projet</li><li>Coordination de 5 directions</li><li>Conduite du changement</li><li>Management d'une équipe de 6</li></ul><a href="#avant">voir le parcours →</a></div>
+      <div class="skill"><h3>CRM et martech</h3><ul><li>CRM sur-mesure (Sheets, Apps Script)</li><li>Brevo : séquences, A/B tests</li><li>Make, API et webhooks</li><li>Meta Ads, SEO local, GEO</li></ul><a href="#auto">voir le cas 3 →</a></div>
+      <div class="skill"><h3>Mesurer</h3><ul><li>Plan de tracking GTM, Analytics</li><li>Clarity (cartes de scroll, sessions)</li><li>Pixel Meta et consentement RGPD</li><li>KPI de funnel, Excel (TCD)</li></ul><a href="#immo">voir le cas 1 →</a></div>
     </div>
-    <p class="small" style="margin-top:28px">Aussi : management d'une équipe de 6, facilitation d'ateliers, conduite du changement, anglais (TOEIC 970), espagnol (C1).</p>
+    <p class="small" style="margin-top:28px">Aussi : facilitation d'ateliers d'intelligence collective, animation de séminaires, formation, copywriting, anglais (TOEIC 970), espagnol (C1).</p>
   </div>
 </section>
 
@@ -540,11 +589,11 @@ p { margin: 0 0 12px; }
 <section class="section section--milk reveal" id="construire">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num">06</span>
+      <span class="sec-num">07</span>
       <div class="kicker">Labo</div>
-      <h2>Ce que je construis avec Claude Code, <em>par plaisir</em></h2>
+      <h2>Prototyper avec l'IA, <em>de l'idée à l'outil</em></h2>
     </div>
-    <p class="intro" style="margin-bottom:26px">Je code dans VS Code avec Claude Code. C'est ma façon de passer d'une idée à un outil qui fonctionne, sans attendre un développeur.</p>
+    <p class="intro" style="margin-bottom:26px">Je code dans VS Code avec Claude Code. En mission, c'est ma façon de rendre une recommandation tangible : un simulateur ou un prototype qui fonctionne, sans attendre un développeur.</p>
     <div class="builds">
       <div class="build"><h3>Simulateur « boule de neige »</h3><p>Ce qu'un euro de pub rapporte à la fin, recommandations et appels Google compris. Bonus du kit.</p></div>
       <div class="build"><h3>Simulateur de bassin d'acquéreurs</h3><p>Combien de foyers peuvent acheter à un prix donné, d'après les données INSEE et les règles d'endettement du HCSF. Pour fixer un prix réaliste.</p></div>
@@ -556,45 +605,13 @@ p { margin: 0 0 12px; }
   </div>
 </section>
 
-<!-- ============ AVANT ============ -->
-<section class="section section--cream reveal" id="avant">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-num">07</span>
-      <div class="kicker">Conseil</div>
-      <h2>La même méthode, en conseil et dans des grands groupes</h2>
-    </div>
-    <div class="firm">
-      <div class="ribbon"></div>
-      <div class="firm-head">
-        <h3>Wavestone, cabinet de conseil</h3>
-        <div class="meta">Consultante expérience client et transformation · déc. 2021 à juin 2024</div>
-      </div>
-      <div class="case">
-        <div class="steps">
-          <div class="step"><h3>Missions client</h3><p>Expérience client d'un opérateur de transport régional : état des lieux, personae, benchmark sectoriel, concept de positionnement et de communication, plan d'amélioration continue. Participation à la réponse à l'appel d'offres.</p><p>Analyse des flux et coûts logistiques d'un terminal sous Excel (TCD), recommandations chiffrées et atelier de priorisation urgent / facile.</p><p>Conduite du changement sur 5 directions (SI, relation client, BU…) : kits managers, FAQ, éléments de langage, animation des comités de pilotage et de projet. Fin de mission menée seule en l'absence du manager, avec un client qui m'adressait directement ses demandes.</p></div>
-        </div>
-        <div class="steps">
-          <div class="step"><h3>Ateliers et séminaires</h3><p>Conception et animation d'ateliers d'intelligence collective, d'un séminaire feuille de route et d'un atelier pour l'AFRC sur l'IA et la relation client. Intervention dans un séminaire sur les tendances de l'expérience client.</p></div>
-          <div class="step"><h3>Management</h3><p>Coordination du pôle Intelligence Collective : équipe de 6 personnes dont 3 recrutées, onboarding, suivi de charge, reporting à la direction. Création d'une formation suivie par une quinzaine de nouveaux arrivants.</p></div>
-          <div class="step"><h3>En parallèle</h3><p>Jusqu'à 2 missions menées en même temps.</p></div>
-        </div>
-      </div>
-    </div>
-    <div class="before">
-      <div><h3>Arval, BNP Paribas</h3><div class="meta">Cheffe de produit nouvelles mobilités · 2020</div><p>Funnel d'adoption d'une app de mobilité (acquisition, activation, rétention), puis entretiens pour comprendre les chiffres. Design Sprint de 5 jours après une vingtaine d'entretiens clients : prototype testé avec 5 clients, MVP priorisé.</p></div>
-      <div><h3>EDF Pulse Studio</h3><div class="meta">Cheffe de projet innovation · 2020 à 2021</div><p>KPI d'expérimentation des POC, guides d'entretien et enquêtes utilisateurs pour des projets à Berlin, Madrid, Moscou et aux États-Unis.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ CONTACT ============ -->
 <section class="section--plum reveal" id="contact" style="padding:0 var(--pad)">
   <div class="cta">
     <div>
       <div class="filet"></div>
-      <h2>Disponible dès janvier 2027. <em class="gold">Parlons de votre équipe growth.</em></h2>
-      <p>Je cherche un CDI à Paris, en growth, paid acquisition ou conseil en marketing digital, chez l'annonceur, en agence ou en cabinet.</p>
+      <h2>Disponible dès janvier 2027. <em class="gold">Parlons de vos missions.</em></h2>
+      <p>Je cherche un CDI en cabinet de conseil à Paris, sur des sujets de data marketing, CRM, expérience client et transformation digitale.</p>
       <div class="cta-actions">
         <a class="btn btn--gold" href="mailto:daph.mmg@gmail.com">daph.mmg@gmail.com</a>
         <a class="btn btn--ghost" href="https://www.linkedin.com/in/daphne-martin1" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -649,7 +666,7 @@ p { margin: 0 0 12px; }
    - la clé = le code du lien, en minuscules (?r=artefact)
    - qui    = ce qui suit « Bonjour »
    - cas    = sections à conseiller, dans l'ordre :
-              methode, immo, kit, auto, competences, construire, avant
+              methode, avant, immo, kit, auto, competences, construire
    - texte  = (facultatif) phrase sur mesure à la place de la phrase par défaut
    Un code absent de la liste (linkedin, mail...) n'affiche rien.
    La pop-up s'ouvre après le bandeau cookies, une fois par session.
@@ -725,8 +742,7 @@ BONJOUR["volubile-mail"] = BONJOUR.volubile;
 /* ------------------------------------------------------------------
    DONNÉES (chiffres arrêtés au 25 novembre 2026)
 ------------------------------------------------------------------ */
-var kitFunnel = [["Leads qualifiés", 247, "247"], ["Visites page de vente", 28, "28"], ["Ventes", 1, "1"]];
-var immoFunnel = [["Prospects", 66, "66"], ["Rendez-vous", 18, "18"], ["Vendeurs qualifiés", 7, "7"], ["Mandats signés", 4, "4"]];
+var kitFunnel =[["Leads qualifiés", 247, "247"], ["Visites page de vente", 28, "28"], ["Ventes", 1, "1"]];
 var kitKpis = [["0,75 €", "coût par lead, objectif 2,50 €"], ["247", "leads pour 184 €"], ["> 30 %", "ouverture moyenne sur 6 emails"], ["~ 6 %", "clic moyen"], ["11 %", "des leads vont sur la page de vente"]];
 var immoKpis = [["542 € → 71 k€", "de pub Meta → commissions potentielles des 2 mandats signés via la pub"], ["91 k€", "de commissions potentielles sur 4 mandats, tous canaux"], ["53", "leads qualifiés, 10,2 € en moyenne"], ["~ 270 €", "de pub par mandat signé"], ["57 %", "de closing sur les vendeurs qualifiés"], ["~100e → 1re", "place du local pack Google"], ["+116 %", "de clics organiques en 3 mois (+265 % d'impressions)"], ["5,0/5", "sur 34 avis Google"]];
 var route = [["Pub Meta", "542 €, 53 leads qualifiés"], ["2 mandats directs", "17 k€ et 54 k€ de commissions potentielles"], ["Réseau et avis", "les clients nourrissent la fiche Google"], ["Fiche Google, ~100e → 1re", "278 clics et 16,6k impressions en 3 mois (+116 %, +265 %)"], ["Appels entrants et recommandations", "2 mandats de plus, environ 20 k€ de commissions"], ["4 mandats, 91 k€", "de commissions potentielles"]];
@@ -781,7 +797,6 @@ var SHOTS = {
     }).join("");
   }
   bars("funnel", kitFunnel);
-  bars("immoFunnel", immoFunnel);
   kpis("kitKpis", kitKpis);
   kpis("immoKpis", immoKpis);
   stops("route", route);
